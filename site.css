@@ -16,8 +16,11 @@
 @font-face { font-family: "Red Hat Display"; font-style: normal; font-weight: 800; font-display: swap; src: url("/fonts/red-hat-display/red-hat-display-800-latin.woff2") format("woff2"); }
 
 *,*::before,*::after{box-sizing:border-box}
-html{font-family:var(--font);font-size:17px;line-height:1.55;color:var(--ink);background:var(--page);-webkit-font-smoothing:antialiased;scroll-behavior:smooth}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+html{font-family:var(--font);font-size:17px;line-height:1.55;color:var(--ink);background:var(--page);-webkit-font-smoothing:antialiased}
+/* Smooth scrolling only once the page has loaded (ready.js), so a link to a section on another page lands on the
+   settled layout, not on one that is still growing while its images and fonts arrive. */
+html.ready{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html.ready{scroll-behavior:auto}}
 body{margin:0}
 h1,h2,h3,p,ul,ol,figure,dl,dd,dt{margin:0}
 ul,ol{padding:0;list-style:none}
@@ -59,6 +62,7 @@ main>section{padding:var(--sp-9) 0}
 .button.xl.secondary{box-shadow:none}
 .button.on-dark.secondary{background:var(--on-dark-fill);color:var(--hero-ink);border-color:var(--on-dark-line)}
 .button:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.hero a:focus-visible,.hero button:focus-visible{box-shadow:0 0 0 3px var(--hero-bg)}
 .cta{display:flex;flex-direction:column;gap:8px;align-items:flex-start}
 .cta .next{font-size:15px;color:var(--ink-3)}
 .cta.on-dark .next{color:var(--hero-ink-2)}
@@ -145,7 +149,7 @@ p a{text-decoration:underline}
 .ba dd.after{color:var(--ink);font-weight:500}
 /* Product screens fade into the dark page (Chris, 2026-11-24): no frame, the image masked to transparent at its foot,
    a deep shadow and a faint accent glow behind it, so the light app screens sit in the dark page instead of on it. */
-.shot{position:relative;isolation:isolate;border-radius:var(--r-box);overflow:visible;background:transparent;box-shadow:none}
+.shot{position:relative;isolation:isolate;width:100%;border-radius:var(--r-box);overflow:visible;background:transparent;box-shadow:none}
 .shot::before{content:"";position:absolute;left:5%;right:5%;top:4%;bottom:32%;border-radius:inherit;box-shadow:var(--shadow-screen);z-index:-1}
 .shot img{border-radius:var(--r-box);-webkit-mask-image:var(--screen-fade);mask-image:var(--screen-fade)}
 .shot.phone{width:min(300px,100%);margin:0 auto;border-radius:28px;aspect-ratio:300/560}
@@ -168,6 +172,7 @@ p a{text-decoration:underline}
 
 /* time, effort */
 .timeline{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--sp-6)}
+.timeline.two,.costs.two{grid-template-columns:repeat(2,1fr)}
 .when{display:flex;flex-direction:column;gap:var(--sp-2);padding-top:var(--sp-4);border-top:2px solid var(--line)}
 .when .k{font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
 .when p{color:var(--ink-2);max-width:34ch}
@@ -187,6 +192,7 @@ p a{text-decoration:underline}
 
 /* guarantee and beta spots */
 .promise{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-5)}
+.promise.one{grid-template-columns:minmax(0,1fr);max-width:36rem}
 .promise .slot{min-height:140px}
 
 /* faq: one question open at a time, native details */
@@ -248,6 +254,7 @@ p a{text-decoration:underline}
 
 /* pricing */
 .plans{display:grid;grid-template-columns:repeat(2,1fr);gap:var(--sp-5)}
+.plans.one{grid-template-columns:minmax(0,1fr);max-width:36rem}
 .plan{background:var(--surface);border-radius:var(--r-box);padding:var(--sp-6);display:flex;flex-direction:column;gap:var(--sp-3)}
 .plan.now{outline:2px solid var(--accent)}
 .plan .k{font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}

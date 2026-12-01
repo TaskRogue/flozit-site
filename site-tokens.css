@@ -52,12 +52,12 @@
   /* Website-only values: the hero over the video, and the shadows */
   --hero-bg: #0b1220;
   --hero-ink: #ffffff;
-  --hero-ink-2: rgba(255, 255, 255, .82);
+  --hero-ink-2: rgba(255, 255, 255, .92);
   --hero-eyebrow: #cfe0ff;
   --hero-shade: rgba(8, 12, 18, .7);
   --hero-shade-end: rgba(10, 18, 33, .45);
   --on-dark-fill: rgba(255, 255, 255, .12);
-  --on-dark-line: rgba(255, 255, 255, .35);
+  --on-dark-line: rgba(255, 255, 255, .6);
   --on-dark-last: rgba(138, 180, 255, .28);
   --pause-line: rgba(255, 255, 255, .4);
   --pause-bg: rgba(10, 18, 33, .55);

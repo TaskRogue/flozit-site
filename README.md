@@ -45,6 +45,8 @@ app's sign-up, https://app.flozit.com/sign-up.
   pointing at a `tokens.css` value, plus the website-only values the app has no token for: the
   hero's colours and overlays over the video, the mock's photo tiles, the shadows, and the two
   large section spacings (64px and 96px). Edited by hand.
+- `ready.js`: adds `class="ready"` to `<html>` once the page has loaded; `site.css` turns smooth scrolling on only
+  then, so a link to a section on another page lands on the settled layout. Nothing else.
 - `menu.js`: closes the phone menu when a link in it is tapped, on Escape and on a tap outside.
   The menu works without it.
 - `tokens.css`, `tokens-dark.css` and `tokens.lock`: a copy of the Flozit app's design tokens, the
