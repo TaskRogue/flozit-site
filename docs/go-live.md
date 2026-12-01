@@ -51,9 +51,9 @@ after Chris's phone check and typed OK.
      `https://flozit.com` (on 2026-11-23 it returned 404).
    The site can go live before these exist, since both fail safe, but the beta button would land
    on a 404 page.
-4. Confirm the remaining `[CONFIRM]` placeholders are either filled in or accepted as they stand:
-   price per month and the guarantee. (The mailing address was filled in and the setup-minutes
-   line removed on 2026-11-25.) They show in the warning colour on the live site until replaced.
+4. Confirm no `[CONFIRM]` placeholder is left (none on 2026-12-01: the price line, the
+   guarantee, the setup minutes and the mailing address were all settled by Chris). A placeholder
+   shows in the warning colour on the live site, so search every page for `placeholder`.
 5. Note the commit `main` is on now, for the rollback: `git rev-parse main` (4368048 on
    2026-11-23).
 
