@@ -104,6 +104,9 @@ p a{text-decoration:underline}
 /* No hero video on a phone, upright or sideways, or a touch screen: the poster stays (Chris, 2026-11-19).
    hero.js never adds the video's sources there, so the file is not downloaded. */
 @media (max-width:560px),(pointer:coarse){.hero-media video,.pause{display:none}}
+/* On a phone the shade is flat across the whole poster (no lighter right edge), so the hero copy keeps AA
+   contrast to the last pixel of every line at 320 and 375. */
+@media (max-width:560px){.hero-shade{background:var(--hero-shade)}}
 @media (min-width:901px){.hero-row{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}}
 
 /* the portal mock at the hero's right (Nov 4 layout) */
