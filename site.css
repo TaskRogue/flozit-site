@@ -39,6 +39,7 @@ main>section{padding:var(--sp-9) 0}
 @media (max-width:900px){.about-grid{grid-template-columns:1fr}}
 .band{background:var(--surface)}
 .measure{max-width:var(--measure)}
+.nowrap{white-space:nowrap}
 
 /* type */
 .eyebrow{font-size:14px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--accent-ink)}
