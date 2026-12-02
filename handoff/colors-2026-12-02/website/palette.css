@@ -1,0 +1,26 @@
+/* flozit.com on the hand-check palette (Chris, 2026-11-12): option B in light mode, option A in dark mode.
+   Loaded after flozit/web/static/tokens.css (type, spacing) and before site.css. Every colour token the site
+   uses is set here, so no page carries a raw colour. Values match docs/design/tokens.md, Hand-check palette. */
+:root{
+  --color-page:#f3f1ed;--color-cream:#f3f1ed;--color-white:#ffffff;--color-card:#ffffff;--color-panel:#ebe7e1;--color-card-tint:#ebe7e1;--color-neutral-bg:#ebe7e1;
+  --color-card-line:#e7e2da;--color-line:#e7e2da;--color-field:#ddd7ce;--color-slate:#4a453e;--color-placeholder:#596a8c;
+  --color-black:#1c1a17;--color-muted:#4a453e;--color-gold-text:#7c3a12;--color-gold:#a4501d;--color-gold-light:#f0a36b;--color-wordmark:#ffffff;
+  --color-primary-bg:#a4501d;--color-primary-text:#ffffff;--color-link:#7c3a12;--color-link-line:#7c3a12;--color-focus-ring:rgba(36,87,197,.35);
+  --color-nav-bg:#1c1a17;--color-nav-text:#4a453e;--color-nav-text-on:#7c3a12;--color-nav-on-bg:#f7e7db;
+  --color-note-bg:#f7e7db;--color-note-line:#ecc6a6;
+  --color-ok:#177540;--color-ok-bg:#e3f5ea;--color-money-under:#177540;--color-money-over:#7a5a00;
+  --color-status-soon:#e0a325;--color-status-soon-text:#7a5a00;--color-status-soon-bg:#fbf1cf;
+  --color-error-text:#a3123a;--color-error-bg:#fde7ec;--color-error-line:#f2b5c4;
+  --radius-control:8px;--radius-box:12px;--radius-button:10px;--radius-bar:4px;
+}
+@media (prefers-color-scheme:dark){:root{
+  --color-page:#141210;--color-cream:#141210;--color-white:#1c1a17;--color-card:#1c1a17;--color-panel:#25221e;--color-card-tint:#25221e;--color-neutral-bg:#25221e;
+  --color-card-line:#2a2723;--color-line:#2a2723;--color-field:#34302a;--color-slate:#c4bdb2;--color-placeholder:#9a9286;
+  --color-black:#f4f1ec;--color-muted:#c4bdb2;--color-gold-text:#ffd0ad;--color-gold:#f0a36b;--color-gold-light:#ffd0ad;--color-wordmark:#141210;
+  --color-primary-bg:#f0a36b;--color-primary-text:#1d0f06;--color-link:#f0a36b;--color-link-line:#f0a36b;--color-focus-ring:rgba(138,180,255,.4);
+  --color-nav-bg:#f4f1ec;--color-nav-text:#c4bdb2;--color-nav-text-on:#ffd0ad;--color-nav-on-bg:#3a2214;
+  --color-note-bg:#3a2214;--color-note-line:#5a3520;
+  --color-ok:#5fcf8a;--color-ok-bg:#15301f;--color-money-under:#5fcf8a;--color-money-over:#f2c94c;
+  --color-status-soon:#d9a23a;--color-status-soon-text:#f2c94c;--color-status-soon-bg:#33280f;
+  --color-error-text:#f49ab0;--color-error-bg:#3a1a24;--color-error-line:#5c2433;
+}}
