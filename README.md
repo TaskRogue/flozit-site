@@ -4,7 +4,7 @@ The Flozit website: plain HTML and one stylesheet, served as-is by GitHub Pages 
 `main`. There is no build step and no framework. Self-hosted fonts (`fonts/`, SIL Open
 Font License): DM Sans for all text, Red Hat Display 800 for the wordmark and the page headings. No trackers, analytics, cookies or outside scripts. The pages are built from
 Claude Design's 20-website (`docs/design/screens/20-website/` in the app repo) and are dark
-for everyone (`<html class="theme-dark">`). Every Request beta access button links to the
+for everyone (`<html class="theme-dark">`). Every Start free button links to the
 app's sign-up, https://app.flozit.com/sign-up.
 
 ## Files
@@ -29,7 +29,7 @@ app's sign-up, https://app.flozit.com/sign-up.
   Google Fonts repository (github.com/google/fonts, `ofl/redhatdisplay/RedHatDisplay[wght].ttf`, font version 1.030,
   commit 06bfe0d6), fixed at weight 800 and subset to Latin with kerning, as WOFF2 (15,036 bytes). One weight, one file,
   `font-display: swap`. Data only: nothing runs from it.
-- `spots.js`: the live beta spots counter beside every Request beta access button. One GET to
+- `spots.js`: the live beta spots counter beside every Start free button. One GET to
   https://app.flozit.com/beta/spots (`{"cap": 10, "remaining": n}`, CORS for https://flozit.com
   only, no cookies sent) sets `html[data-beta]` to open, last (3 or fewer) or full (0: the button
   reads Beta is full and links to support@flozit.com). A failed, slow (over 3 seconds) or odd

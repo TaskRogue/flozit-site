@@ -34,7 +34,7 @@ after Chris's phone check and typed OK.
 - **New assets:** `site.css`, `site-tokens.css`, `tokens.css`, `tokens-dark.css`, `tokens.lock`,
   `hero.js`, `spots.js`, `menu.js`, `site.webmanifest`, `sitemap.xml`, the fonts under `fonts/`,
   the hero video, poster, photos and product screens under `media/`, the icons under `img/`.
-- **Outside links the new site depends on:** every Request beta access button goes to
+- **Outside links the new site depends on:** every Start free button goes to
   `https://app.flozit.com/sign-up`. The spots chip reads `GET https://app.flozit.com/beta/spots`
   and expects `{"cap": 10, "remaining": n}` with CORS allowing `https://flozit.com`. If either is
   missing the site still works: the button is an ordinary link, and the chip stays hidden.
@@ -86,7 +86,7 @@ All of this is done by Chris or with Chris's typed OK, never by the website sess
      ignored `_config.yml`; check that no `.nojekyll` file was added (never add one).
    - The hero video plays on a computer and stays a still image on a phone.
    - The spots chip shows a count, or nothing, never a placeholder number.
-   - A Request beta access button opens the app's sign-up.
+   - A Start free button opens the app's sign-up.
    - The browser's address bar shows the lock; HTTPS is enforced in Settings, Pages.
 4. GitHub Pages sends `Cache-Control: max-age=600`, so a visitor who had the old site open can
    see it for up to ten minutes after the merge. That is normal; wait rather than re-push.

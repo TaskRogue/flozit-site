@@ -23,7 +23,7 @@ You run mechanical browser checks on the flozit.com website and compare it with 
    - open: `{"cap": 10, "remaining": 7}` - the line reads "7 of 10 beta spots left", `html[data-beta="open"]`;
    - last: `{"cap": 10, "remaining": 2}` - `data-beta="last"`, the accent tint as drawn;
    - full: `{"cap": 10, "remaining": 0}` - `data-beta="full"`, the button and line as drawn, linking where `spots.js` and the design say;
-   - failure, a 3-second-plus delay, a malformed answer, and remaining below 0 or above cap - no count shown, no placeholder number, the plain Request beta access button kept.
+   - failure, a 3-second-plus delay, a malformed answer, and remaining below 0 or above cap - no count shown, no placeholder number, the plain Start free button kept.
    Screenshot each state on home at 375 and 1280.
 5. **The menu sheet** (320, 375 and 768 where the header shows it): it opens from its button, every link in it is reachable and at least 44px tall, it closes on a link tap, on Escape (focus returns to the menu button) and on a tap outside, and the page behind does not scroll sideways while it is open. Screenshot it open.
 6. **Reduced-motion poster** (`hero.js`): with `reducedMotion: "reduce"`, the hero shows its still poster and no video plays or downloads (check the network log for the video file). Without reduced motion at 1280, the video may play as drawn; on phone widths it shows the poster.

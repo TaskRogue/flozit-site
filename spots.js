@@ -1,4 +1,4 @@
-/* The live beta spots counter beside every Request beta access button (Claude Design 20-website;
+/* The live beta spots counter beside every Start free button (Claude Design 20-website;
    Chris, 2026-11-12 and 2026-11-18). It asks the app once per page view for
    {"cap": C, "remaining": n} (GET https://app.flozit.com/beta/spots: public, read-only, no names or
    addresses, cached a minute) and sets html[data-beta]:
@@ -6,7 +6,7 @@
      last  1 to 3 spots left: the same line in the accent tint
      full  0 left: the button reads Beta is full and links to support@flozit.com
    A failed, slow (over 3 seconds) or malformed answer sets nothing, so the page keeps its
-   Request beta access button and line with no count, never a placeholder number.
+   Start free button and line with no count, never a placeholder number.
    No cookies (credentials: omit), no tracking, nothing stored. */
 (function () {
   var URL = "https://app.flozit.com/beta/spots";

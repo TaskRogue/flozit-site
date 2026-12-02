@@ -57,7 +57,7 @@ main>section{padding:var(--sp-9) 0}
 /* buttons and links: actions are buttons, the main one is the accent; a line under each says what happens next */
 .button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 var(--sp-5);border-radius:var(--r-btn);background:var(--accent);color:var(--accent-on);font-weight:600;font-size:17px;text-decoration:none;border:0;cursor:pointer;white-space:nowrap}
 .button.secondary{background:var(--surface);color:var(--ink);border:1px solid var(--ink-3)}
-/* The main sign-up button, extra large (Chris, 2026-11-24): the hero's Request beta access only. */
+/* The main sign-up button, extra large (Chris, 2026-11-24): the hero's Start free only. */
 .button.xl{min-height:64px;padding:0 40px;font-size:21px;font-weight:700;border-radius:14px;box-shadow:var(--shadow-cta)}
 .button.xl.secondary{box-shadow:none}
 .button.on-dark.secondary{background:var(--on-dark-fill);color:var(--hero-ink);border-color:var(--on-dark-line)}
@@ -280,7 +280,7 @@ p a{text-decoration:underline}
 .legal-sec li+li{margin-top:var(--sp-2)}
 @media (max-width:900px){.plans{grid-template-columns:1fr}.legal-grid{grid-template-columns:1fr}.legal-toc{position:static;flex-direction:row;flex-wrap:wrap;gap:4px}}
 
-/* the live beta spots counter beside every Request beta access button; absent when the count can't load */
+/* the live beta spots counter beside every Start free button; absent when the count can't load */
 .btn-row{display:inline-flex;align-items:center;gap:var(--sp-4);flex-wrap:wrap}
 .spots-wrap{display:inline-flex}
 .spots{display:inline-flex;align-items:center;gap:8px;min-height:32px;padding:0 12px;border-radius:16px;background:var(--surface-2);color:var(--ink-2);font-size:14px;font-weight:500;white-space:nowrap}
@@ -341,6 +341,9 @@ main>section[id]{scroll-margin-top:64px}
    is open, last or full. Without it the button and its line stand alone, the design's nocount state. */
 .spots-wrap{display:none}
 html[data-beta] .spots-wrap{display:inline-flex}
+/* On a phone the chip row under a button keeps its 32px before the count arrives, so a jump to a section lower
+   on the page (for example /#faq) lands in the same place whether or not the count has loaded. */
+@media (max-width:900px){.btn-row .spots-wrap{display:flex;min-height:32px}.btn-row .spots-wrap .spots{display:none}html[data-beta] .btn-row .spots-wrap .spots{display:inline-flex}}
 html[data-beta] .spots-wrap.desk-only{display:inline-flex}
 @media (max-width:900px){html[data-beta] .spots-wrap.desk-only{display:none}}
 [data-beta-full]{display:none}

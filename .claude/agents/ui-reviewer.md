@@ -26,10 +26,10 @@ The pages are home (`index.html`), about (`about/index.html`), pricing (`pricing
 
 - **Against the design:** layout, order of sections, spacing, type sizes and weights, colors, radii, icons, images and copy, page by page and width by width. Any difference from the design PNGs or HTML is a finding unless the diff says the design changed.
 - **Values:** any color, size or font in the change that is not a site token, or any inline style.
-- **Between pages:** the same thing must look and sit the same on every page: the header, the wordmark and logo size, the Request beta access button and its spots line, the menu sheet, section headings, the footer. Any page that differs is a finding, with the pages named.
+- **Between pages:** the same thing must look and sit the same on every page: the header, the wordmark and logo size, the Start free button and its spots line, the menu sheet, section headings, the footer. Any page that differs is a finding, with the pages named.
 - **Alignment:** edges that should line up and do not; text that wraps badly at 320 or 375px; a lone word on a line in a heading or button.
 - **Spacing:** gaps that look uneven within a page, or different from the same gap on another page.
-- **Buttons and links:** one main button per section as drawn; tap targets at least 44px; every Request beta access button goes where the design says; the spots line in the state the screenshot shows (open, last, full, or none when the count did not load).
+- **Buttons and links:** one main button per section as drawn; tap targets at least 44px; every Start free button goes where the design says; the spots line in the state the screenshot shows (open, last, full, or none when the count did not load).
 - **Phone:** no sideways scroll at 320px; the menu sheet opens, closes on a link, Escape or a tap outside; the hero shows its poster when motion is reduced.
 - **Wording style:** sentence case, no exclamation marks or em dashes, plain words, the same name for the same thing on every page, and the copy exactly as approved in the design.
 - **Every line earns its place:** every line of text must help the visitor understand Flozit or act. List each line you would cut, quoted, with the reason (tagline, decorative label, repeats what the page shows). Never propose cutting required legal text (the terms, the privacy policy, the e-signature and data wording) or anything that answers a likely question.
