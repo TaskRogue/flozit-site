@@ -12,7 +12,7 @@ Now:
 
 New, exactly:
 
-> Every homeowner email ends with your business name and address, then "Sent with Flozit." An email your AI assistant drafted, such as a weekly update or a reply it wrote, also says "Written by [your business]'s AI assistant.", even if you edited it before it went. Reminders and weekly updates carry a link to stop them.
+> Every homeowner email ends with your business name and address, then "Powered by Flozit." An email your AI assistant drafted, such as a weekly update or a reply it wrote, also says "Written by [your business]'s AI assistant.", even if you edited it before it went. Reminders and weekly updates carry a link to stop them.
 
 ### 2. privacy/index.html, "Email and Gmail", add after the paragraph about connecting Gmail (the one that says Flozit can't read, change or delete anything in your Gmail)
 
@@ -21,6 +21,8 @@ New sentence, exactly:
 > Flozit's use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.
 
 Link "Google API Services User Data Policy" to https://developers.google.com/terms/api-services-user-data-policy (it opens Google's page; the site has no other outside links in the policy, so give it the same link style as the policy's support@flozit.com link).
+
+**Correction, 2026-12-02:** the credit is "Powered by Flozit.", not "Sent with Flozit.": one credit everywhere (Chris, 2026-11-02, confirmed 2026-11-17), and it is what every email says. The live policy's "Sent with Flozit." was out of date; the approved paragraph above now matches the emails.
 
 ### Check after the change
 
